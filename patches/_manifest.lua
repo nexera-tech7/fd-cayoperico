@@ -2,7 +2,7 @@
 
 
 return {
-    "tstudio",
+    "fd",
     "fiv3devs",
     "kiiya",
     "fm",

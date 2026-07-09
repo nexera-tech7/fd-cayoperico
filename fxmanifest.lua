@@ -14,7 +14,7 @@ this_is_a_map 'yes'
 ui_page 'src/web/dist/index.html'
 
 files {
-    'tstudio_timecycles.xml',
+    'fd_timecycles.xml',
     'src/web/dist/**/*',
     'elevators/*.lua',
     'patches/*.lua',
@@ -22,11 +22,11 @@ files {
     'gta5.meta',
     'doortuning.ymt',
     'heightmap.dat',
-    'audio/tstudio_door_game.dat151.rel'
+    'audio/fd_door_game.dat151.rel'
 }
 
-data_file 'TIMECYCLEMOD_FILE' 'tstudio_timecycles.xml'
-data_file 'AUDIO_GAMEDATA' 'audio/tstudio_door_game.dat'
+data_file 'TIMECYCLEMOD_FILE' 'fd_timecycles.xml'
+data_file 'AUDIO_GAMEDATA' 'audio/fd_door_game.dat'
 
 shared_scripts {
     'config.lua',
