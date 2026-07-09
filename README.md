@@ -1,6 +1,6 @@
 # fd-cayoperico
 
-**MLO map bundle for FiveM** — Cayo Perico and a curated set of enterable interiors, packaged as a single map resource with elevators, entity-set door control, IPL activation, and patch loading.
+**MLO map bundle for FiveM**  Cayo Perico and a curated set of enterable interiors, packaged as a single map resource with elevators, entity-set door control, IPL activation, and patch loading.
 
 - **Author:** Forge Development
 - **Description by:** Sangam King
@@ -73,7 +73,7 @@ fd-cayoperico/
 
 - Map data and interiors bundled per original authors (see `patches/` for per-map attribution).
 - Packaging & maintenance: **Forge Development**
-- Description: **Sangam King**
+- Description: **ALL LICENSE OF THIS IS WITH FD**
 
 ---
 
