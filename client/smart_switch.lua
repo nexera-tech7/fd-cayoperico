@@ -325,7 +325,7 @@ for L7_1, L8_1 in L3_1, L4_1, L5_1, L6_1 do
           L5_2 = L18_1
           if L5_2 then
             L5_2 = TriggerServerEvent
-            L6_2 = "tstudio_zmapdata:blindToggle"
+            L6_2 = "fd-cayoperico:blindToggle"
             L7_2 = L4_2
             L8_2 = L18_1
             L9_2 = A1_2
@@ -365,10 +365,10 @@ for L7_1, L8_1 in L3_1, L4_1, L5_1, L6_1 do
         L5_2(L6_2, L7_2, L8_2, L9_2, L10_2, L11_2)
       end
       L20_1 = RegisterNetEvent
-      L21_1 = "tstudio_zmapdata:blindSync"
+      L21_1 = "fd-cayoperico:blindSync"
       L20_1(L21_1)
       L20_1 = AddEventHandler
-      L21_1 = "tstudio_zmapdata:blindSync"
+      L21_1 = "fd-cayoperico:blindSync"
       function L22_1(A0_2, A1_2, A2_2, A3_2)
         local L4_2, L5_2, L6_2, L7_2, L8_2, L9_2
         L4_2 = GetPlayerServerId

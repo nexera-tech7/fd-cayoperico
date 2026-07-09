@@ -166,7 +166,7 @@ local function processActiveResources(activeResources)
   TStudioUtils.Debug("^2[TStudio IPL BLOCKER]^7 Interior blocking process completed")
 end
 
-RegisterNetEvent("tstudio_zmapdata:resourcesReady", function(activeResources)
+RegisterNetEvent("fd-cayoperico:resourcesReady", function(activeResources)
   TStudioUtils.Debug(
     "^2[TStudio IPL BLOCKER]^7 Received resources ready notification from server"
   )

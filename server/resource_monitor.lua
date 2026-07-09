@@ -55,7 +55,7 @@ CreateThread(function()
         
         if elapsedTime >= timeout then
             TStudioUtils.Debug("^3[TStudio RESOURCE MONITOR]^7 Timeout reached after 2 minutes - proceeding with available resources")
-            TriggerClientEvent("tstudio_zmapdata:resourcesReady", -1, availableResources)
+            TriggerClientEvent("fd-cayoperico:resourcesReady", -1, availableResources)
             break
         end
         
@@ -86,7 +86,7 @@ CreateThread(function()
                 "^2[TStudio RESOURCE MONITOR]^7 All %d resources ready! Notifying clients...", 
                 totalCount
             ))
-            TriggerClientEvent("tstudio_zmapdata:resourcesReady", -1, availableResources)
+            TriggerClientEvent("fd-cayoperico:resourcesReady", -1, availableResources)
             break
         else
             if elapsedTime % 10000 < 2000 then
@@ -126,7 +126,7 @@ AddEventHandler("onResourceStart", function(resourceName)
                     end
                 end
                 
-                TriggerClientEvent("tstudio_zmapdata:resourcesReady", -1, currentResources)
+                TriggerClientEvent("fd-cayoperico:resourcesReady", -1, currentResources)
             end)
         else
             TStudioUtils.Debug(string.format(
@@ -167,7 +167,7 @@ AddEventHandler("playerJoining", function()
                     "^2[TStudio RESOURCE MONITOR]^7 Notifying reconnected player (ID: %d) about ready resources", 
                     playerId
                 ))
-                TriggerClientEvent("tstudio_zmapdata:resourcesReady", playerId, availableResources)
+                TriggerClientEvent("fd-cayoperico:resourcesReady", playerId, availableResources)
             end)
         else
             TStudioUtils.Debug(string.format(
@@ -181,7 +181,7 @@ AddEventHandler("playerJoining", function()
                 "^2[TStudio RESOURCE MONITOR]^7 Notifying reconnected player (ID: %d) - no resources to monitor", 
                 playerId
             ))
-            TriggerClientEvent("tstudio_zmapdata:resourcesReady", playerId, {})
+            TriggerClientEvent("fd-cayoperico:resourcesReady", playerId, {})
         end)
     end
 end)

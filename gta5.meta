@@ -1133,7 +1133,7 @@
 	  <fileType>OBJ_COVER_TUNING_FILE</fileType>
 	</Item>
 	<Item>
-	  <filename>resources:/tstudio_zmapdata/doortuning</filename>
+	  <filename>resources:/fd-cayoperico/doortuning</filename>
 	  <fileType>DOOR_TUNING_FILE</fileType>
 	</Item>
 	<Item>
@@ -1145,7 +1145,7 @@
 	  <fileType>MAPZONES_FILE</fileType>
 	</Item>
 	<Item>
-	  <filename>resources:/tstudio_zmapdata/heightmap.dat</filename>
+	  <filename>resources:/fd-cayoperico/heightmap.dat</filename>
 	  <fileType>WORLD_HEIGHTMAP_FILE</fileType>
 	</Item>
 	<Item>
